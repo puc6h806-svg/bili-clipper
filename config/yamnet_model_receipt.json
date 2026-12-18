@@ -1,0 +1,6 @@
+{
+  "model": "YAMNet",
+  "original_sha256": "97e095701a0d7849a087f7d6b70820f086eac2c353df3ca341722cfa2d5d16e5",
+  "batch_model_sha256": "b9bb057715032d9594d820dda04f02d81628a17919156d7e06d5d5833ab64d05",
+  "batched_vs_original_max_diff": 0.0
+}

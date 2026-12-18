@@ -1,0 +1,18 @@
+[Unit]
+Description=Daily Bilibili live replay check, download, and multiprocess ASR transcription (03:00 CST)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=<YOUR_USER>
+Group=<YOUR_USER>
+WorkingDirectory=<BILI_CLIPPER_ROOT>
+Environment=BILI_CLIPPER_ROOT=<BILI_CLIPPER_ROOT>
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+Environment=TZ=Asia/Shanghai
+Nice=5
+TimeoutStartSec=0
+ExecStart=<PYTHON_BIN> <BILI_CLIPPER_ROOT>/scripts/auto_daily_sync.py
+
+# 复制到 /etc/systemd/system/bili-daily-sync.service 并替换尖括号占位符

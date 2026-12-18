@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.sh text eol=lf
+bin/bili-clipper text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.csv text eol=lf
+*.example text eol=lf

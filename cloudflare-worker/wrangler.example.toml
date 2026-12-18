@@ -1,0 +1,26 @@
+name = "bili-clipper-archive"
+main = "src/worker.js"
+compatibility_date = "2026-12-07"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "SITE_KV"
+id = "<YOUR_KV_NAMESPACE_ID>"
+
+[vars]
+WORKER_NAME = "bili-clipper-archive"
+# 由 `bili-clipper site-portal publish` 返回的固定 site_manifest.json 直接下载 URL
+MANIFEST_URL = "https://drive.usercontent.google.com/download?id=<YOUR_MANIFEST_FILE_ID>&export=download&confirm=t"
+
+# 如需保护 /_sync 接口，请使用 Wrangler Secret 设置（不要明文写入此文件）：
+# npx wrangler secret put SYNC_TOKEN
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+
+[observability.traces]
+enabled = true

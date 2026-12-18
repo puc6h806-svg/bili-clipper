@@ -1,0 +1,6 @@
+# 有序发布队列示例（复制为 jobs/publish_queue.txt 使用）
+# 每行填写一个已生成好 reports/timeline_clips 的 job_id；支持空行与 # 注释。
+# 运行 ops/run_ordered_publish_queue.sh 时，每轮循环都会重读本文件，支持在排队期间中途插队。
+
+# streamer_a_20261215
+# streamer_a_20261216

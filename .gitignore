@@ -1,0 +1,43 @@
+# Secrets & credentials
+.secrets/
+*.cookie
+rclone.conf
+.env
+*.pem
+*.key
+
+# Runtime data, jobs, logs, models & large binaries
+jobs/
+logs/
+models/
+assets/*.onnx
+*.mp4
+*.mkv
+*.flv
+*.mov
+*.ts
+*.m4s
+*.wav
+*.aac
+*.flac
+*.npz
+
+# Generated portal runtime artifacts & local wrangler config
+portal/streamers.json
+portal/site_manifest.json
+portal/site_dist/
+portal/cloudflare_deployment.json
+cloudflare-worker/wrangler.toml
+cloudflare-worker/.wrangler/
+cloudflare-worker/node_modules/
+
+# Python / OS / Editor
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db

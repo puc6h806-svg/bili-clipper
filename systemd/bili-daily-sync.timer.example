@@ -1,0 +1,14 @@
+[Unit]
+Description=Run Bilibili replay check & multiprocess ASR daily at 03:00 Asia/Shanghai
+
+[Timer]
+OnCalendar=*-*-* 03:00:00 Asia/Shanghai
+AccuracySec=1min
+Persistent=false
+Unit=bili-daily-sync.service
+
+[Install]
+WantedBy=timers.target
+
+# 复制到 /etc/systemd/system/bili-daily-sync.timer 后执行：
+# sudo systemctl daemon-reload && sudo systemctl enable --now bili-daily-sync.timer

@@ -1,0 +1,13 @@
+{
+  "streamers": {
+    "10000001": {
+      "uid": "10000001",
+      "name": "示例主播A",
+      "room_id": "20000001",
+      "badge": "B站虚拟主播",
+      "bio": "杂谈、歌回与日常互动录播归档示例配置",
+      "accent_color": "#6366f1",
+      "job_prefix": "streamer_a"
+    }
+  }
+}
